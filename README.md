@@ -143,7 +143,7 @@ CREATE TABLE "data_tags" (
 
 ```bash
 git clone <このリポジトリ>
-cd passman
+cd passman/android_app
 ./gradlew assembleDebug
 ```
 
